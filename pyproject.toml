@@ -1,0 +1,7 @@
+[build-system]
+requires = ["setuptools"]
+[project]
+name = "sentiment"
+version = "0.1.0"
+[project.scripts]
+sentiment = "sentiment.cli:main"
